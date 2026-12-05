@@ -128,7 +128,7 @@ jobs:
     needs: [build, deploy-dev]
     runs-on: ubuntu-latest
     environment:
-      name: production
+      name: prod          # must match the protected environment setup_a9.sh created
       url: ${{ steps.deploy.outputs.url }}
     steps:
       - uses: google-github-actions/auth@v2
